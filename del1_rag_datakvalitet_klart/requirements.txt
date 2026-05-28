@@ -1,0 +1,9 @@
+pandas
+numpy
+python-dotenv
+langchain
+langchain-openai
+langchain-community
+chromadb
+jupyter
+ipykernel

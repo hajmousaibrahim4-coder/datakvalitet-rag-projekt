@@ -1,0 +1,16 @@
+product_id,namn,kategori,beskrivning,pris,storlek,material,farg,betyg,lager,uppdaterad
+1,Regnjacka Nord,jacka,Vattentät regnjacka med tejpade sömmar. Passar bra för regn och vind.,899,M,Polyester,Svart,4.8,12,2026-04-20
+2,Löparsko Active,skor,Lätt löparsko med bra dämpning för träning och promenader.,1199,42,Mesh,Blå,4.6,8,2026-04-18
+3,Bomulls T-shirt Basic,T-shirt,Mjuk t-shirt i 100 procent bomull. Passar till vardag.,199,L,Bomull,Vit,4.2,30,2026-04-15
+4,Jeans Classic,byxor,Klassiska jeans med normal passform.,599,32/32,Denim,Blå,4.1,15,2026-03-30
+5,Vinterjacka Polar,Jacka,Varm vinterjacka för kalla dagar. Fodrad och vindtålig.,1499,XL,Polyester,Grön,4.7,6,2026-02-22
+6,Hoodie Street,Tröja,Bekväm hoodie med luva och ficka framtill.,499,M,Bomull/Polyester,Grå,4.4,20,2026-04-08
+7,Skjorta Office,skjorta,Stilren skjorta som passar arbete och presentationer.,399,L,Bomull,Ljusblå,4.0,18,2026-04-01
+8,Träningsbyxa Flex,byxor,Mjuka träningsbyxor för gym och vardag.,349,M,Polyester,Svart,4.3,25,2026-04-12
+9,Sommarklänning Sol,klänning,Lätt sommarklänning med blommigt mönster.,499,S,Viskos,Gul,4.5,10,2026-04-10
+10,Keps Urban,accessoarer,Justerbar keps som skyddar mot sol.,149,One size,Bomull,Svart,3.9,40,2026-03-25
+11,Regnjacka Nord,jacka,Vattentät regnjacka med tejpade sömmar. Passar bra för regn och vind.,899,M,Polyester,Svart,4.8,12,2026-04-20
+12,Sneaker City,skor,,799,41,Läder,Vit,,14,2026-04-03
+13,Jacka Felpris,jacka,Jacka med fel pris i datan.,gratis,M,Polyester,Röd,4.0,5,2026-03-11
+14,Strumpor Warm,accessoarer,Varma strumpor för vinter.,79,43-46,Ull,Svart,4.2,-3,2026-04-07
+15,Tshirt Basic,t-shirt,Mjuk tshirt i bomull. Liknar Basic-modellen.,199,L,Bomull,Vit,4.1,22,2026-04-15
